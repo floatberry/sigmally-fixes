@@ -9,6 +9,21 @@
 		"Keep the alert short and unintrusive, as it shifts all the buttons down and out of the main UI.",
 		"No HTML; the < and > characters are stripped."
 	],
+	"2.8.12": {
+		"ok": false,
+		"alert": "Private servers have been moved to https://inf.gg 💜",
+		"color": "#09f"
+	},
+	"2.8.11": {
+		"ok": false,
+		"alert": "Private servers have been moved to https://inf.gg 💜",
+		"color": "#09f"
+	},
+	"2.8.10": {
+		"ok": false,
+		"alert": "Private servers have been moved to https://inf.gg 💜",
+		"color": "#09f"
+	},
 	"2.8.9": {
 		"ok": false,
 		"alert": "This version of Sigmally Fixes may have broken W feeding for you. Upgrade to fix: {autolink}",
